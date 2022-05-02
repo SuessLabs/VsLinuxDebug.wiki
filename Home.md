@@ -1,6 +1,15 @@
 Welcome to the Visual Studio Linux Debugger wiki!
 
-Currently, this project works seamlessly with PLINK. In the future, we aim to provide stronger support for SSH connections and remote GUI debugging.
+## Current Features
+
+* Build and deploy to a remote machine
+* Remotely debug application
+  * Requires `PLink.exe`
+  * Console apps supported
+
+## Future Features
+
+The project aims to provide stronger support for SSH connection support and remote GUI debugging.
 
 ## References
 
