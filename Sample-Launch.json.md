@@ -1,5 +1,3 @@
-## Sample
-
 The following is a sample of the generated `launch.json` file.
 
 In this sample, it is using PuTTY's PLink with a manually provided password and not an SSH key file (`ppk`).
