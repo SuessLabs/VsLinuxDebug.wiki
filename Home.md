@@ -4,7 +4,7 @@ Welcome to the Visual Studio Linux Debugger wiki!
 
 * Build and deploy to a remote machine
 * Remotely debug application
-  * Requires `PLink.exe`
+  * Requires `PLink.exe` from [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
   * Console apps supported
 
 ## Future Features
