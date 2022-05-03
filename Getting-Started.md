@@ -1,12 +1,27 @@
 This document outlines the process for installing everything from scratch.
 
-## Linux .NET Installation
-
 Though this project supports everywhere that .NET (Core) is supported, this section outlines steps for **Ubuntu 22.04 LTE**. It's recommended to use the official [Microsoft Install .NET on Linux](https://docs.microsoft.com/en-us/dotnet/core/install/linux) guide.
 
 If this is a new Ubuntu VM on Virtual Box, don't forget to install the extensions `$ sudo apt install virtualbox-ext-pack`
 
+## Linux Configuration
+
 Before getting started, make sure your system has the latest updates.
+
+### Install OpenSSH Server
+
+On your Linux machine install OpenSSH Server
+
+```bash
+sudo apt update
+sudo apt install openssh-server
+```
+
+Now test your connection on Windows
+
+```bash
+ssh USERNAME@IPADDRESS
+```
 
 ### Install .NET 6
 
