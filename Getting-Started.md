@@ -37,14 +37,20 @@ For other .NET versions reference the table below
 
 ## Install Extension
 
+Alternatively, you can manually download it from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=SuessLabs.VSLinuxDebugger)
+
 1. Open Visual Studio
-2. Install VS Linux Debugger
-  * Search for "VS Linux Debugger"
-  * Or, download manually from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=SuessLabs.VSLinuxDebugger)
-3. 
+2. Extensions > Manage Extensions
+3. Search for "VS Linux Debugger"
+4. Install and restart Visual Studio
 
 ## Configure the Extension
 
-1. Get your remote machine's IP
-    * `$ ifconfig`
-2. 
+First, get your remote machine's IP (`$ ifconfig`)
+
+1. Visual Studio > Tools > **Options**
+2. Select, "**Linux Debugger**" from the treeview
+3. Input the IP Address
+4. Input the User Name
+5. Input the Password
+6. Click, OK
