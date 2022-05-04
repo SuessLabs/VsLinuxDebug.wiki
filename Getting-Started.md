@@ -8,13 +8,14 @@ If this is a new Ubuntu VM on Virtual Box, don't forget to install the extension
 
 Before getting started, make sure your system has the latest updates.
 
-### Install OpenSSH Server
+### Linux Prerequisites
 
-On your Linux machine install OpenSSH Server
+On your Linux machine install OpenSSH Server and cURL.
 
 ```bash
 sudo apt update
 sudo apt install openssh-server
+sudo apt install curl
 ```
 
 Now test your connection on Windows
