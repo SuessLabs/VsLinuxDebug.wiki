@@ -69,3 +69,26 @@ First, get your remote machine's IP (`$ ifconfig`)
 4. Input the User Name
 5. Input the Password
 6. Click, OK
+
+## Deploy and Debug
+
+Now you're ready to deploy and debug your applications! We'll begin by making a new .NET 6 Console application.
+
+Deployment logging is displayed in the Output Window's "Linux Debugger" dropdown.
+
+### Console Debugging
+
+After setting your breakpoint, you can now Deploy and Debug!
+
+1. Visual Studio > Extensions > **Linux Debugger**
+2. Select, **Build, Deploy and Debug**
+
+### GUI Debugging
+
+To debug Linux GUI applications debugging, I'm currently working on a solution for that.  For now, you can still use **Build and Deploy** followed by manually attaching to the process in Visual Studio to debug it.
+
+1. VS: Linux Debugger > **Build and Deploy**
+1. Run the app on the remote machine via, "**dotnet MyApp.dll**"
+1. VS: Debug > **"Attach to Process..."**
+1. Connection Type to, **SSH**
+1. Connection Target: **"UserName@IPADDRESS"**
