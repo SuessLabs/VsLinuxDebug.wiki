@@ -66,9 +66,8 @@ First, get your remote machine's IP (`$ ifconfig`)
 
 1. Visual Studio > Tools > **Options**
 2. Select, "**Linux Debugger**" from the treeview
-3. Input the IP Address
-4. Input the User Name
-5. Input the Password
+3. Input: Remote Host IP Address
+4. Input: User Name and Password
 6. Click, OK
 
 ## Deploy and Debug
@@ -88,8 +87,8 @@ After setting your breakpoint, you can now Deploy and Debug!
 
 To debug Linux GUI applications debugging, I'm currently working on a solution for that.  For now, you can still use **Build and Deploy** followed by manually attaching to the process in Visual Studio to debug it.
 
-1. VS: Linux Debugger > **Build and Deploy**
-1. Run the app on the remote machine via, "**dotnet MyApp.dll**"
-1. VS: Debug > **"Attach to Process..."**
+1. (VS) Linux Debugger > **Build and Deploy**
+1. Run the app on the remote machine via, `dotnet MyApp.dll`
+1. (VS) Debug > **"Attach to Process..."**
 1. Connection Type to, **SSH**
 1. Connection Target: **"UserName@IPADDRESS"**
