@@ -91,4 +91,9 @@ To debug Linux GUI applications debugging, I'm currently working on a solution f
 1. Run the app on the remote machine via, `dotnet MyApp.dll`
 1. (VS) Debug > **"Attach to Process..."**
 1. Connection Type to, **SSH**
-1. Connection Target: **"UserName@IPADDRESS"**
+1. Connection Target: **"UserName@IPADDRESS"** `<enter>`
+  * If its the first time connecting to the machine
+  * Input user credentials. Click, **Connect**
+1. Check, _Managed (.NET Core for Unix)_
+
+Your system should begin debugging.
