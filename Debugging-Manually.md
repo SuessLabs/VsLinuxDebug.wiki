@@ -1,21 +1,33 @@
-### Console Debugging
+# Manual Debugging
 
-After setting your breakpoint, you can now Deploy and Debug!
+In most cases, you should be able to automatically debug via **Build, Deploy and Debug**. However, some Linux distros or configurations can be troublesome, causing some developers to do a semi-manual debugging process.
 
-1. Visual Studio > Extensions > **Linux Debugger**
-2. Select, **Build, Deploy and Debug**
+To debug Linux GUI applications debugging, a solution is currently in progress. For now, you'll have to use this semi-automated process.
 
-### GUI Debugging
+## Steps
 
-To debug Linux GUI applications debugging, I'm currently working on a solution for that.  For now, you can still use **Build and Deploy** followed by manually attaching to the process in Visual Studio to debug it.
+For Console apps only, perform the following:
+
+* In the app's `Main()` add the line, `Console.ReadLine()` at the beginning.
+* This can be surrounded by `#if DEBUG` to ensure this doesn't go into your software Releases
 
 1. (VS) Linux Debugger > **Build and Deploy**
 2. Run the app on the remote machine via, `dotnet MyApp.dll`
 3. (VS) Debug > **"Attach to Process..."**
-4. Connection Type to, **SSH**
-5. Connection Target: **"UserName@IPADDRESS"** `<enter>`
-    * If its the first time connecting to the machine
+4. Select _Connection Type_, **SSH**
+5. Set the _Connection Target_: **"UserName@IPADDRESS"**. Press, `<enter>`
     * Input user credentials. Click, **Connect**
-6. Check, _Managed (.NET Core for Unix)_
+    * If prompted with **Accept Host Key**, click, **Yes**
+6. Select your Process and click, **Attach**
+    * _Process_ is **dotnet**, and _Title_ will be the command you typed. 
+7. Check, _**Managed (.NET Core for Unix)**_
+8. Click, **OK**
 
-Your system should begin debugging.
+Next Visual Studio will briefly show a pop-up stating, "_Launching debugger adapter..._" and hit your breakpoint
+
+
+### Extended Debugging
+
+
+    * Click, **Find**
+    * If prompted, accept the Window Defender Firewall prompt, clicking appropriate boxes (_both Private and Public if applicable_)
