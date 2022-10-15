@@ -27,19 +27,22 @@ This will allow your app to start up and wait for you to **Attach to Process** a
 
 ## GUI and Console Steps
 
-1. (VS) Linux Debugger > **Build and Deploy**
-2. Run the app on the remote machine via, `dotnet MyApp.dll`
-3. (VS) Debug > **"Attach to Process..."**
-4. Select _Connection Type_, **SSH**
-5. Set the _Connection Target_: **"UserName@IPADDRESS"**. Press, `<enter>`
+1. Set your desired breakpoints
+2. (VS) Linux Debugger > **Build and Deploy**
+3. Run the app on the remote machine via, `dotnet MyApp.dll`
+4. (VS) Debug > **"Attach to Process..."**
+5. Select _Connection Type_, **SSH**
+6. Set the _Connection Target_: **"UserName@IPADDRESS"**. Press, `<enter>`
     * Input user credentials. Click, **Connect**
     * If prompted with **Accept Host Key**, click, **Yes**
-6. Select your Process and click, **Attach**
+7. Select your Process and click, **Attach**
     * _Process_ is **dotnet**, and _Title_ will be the command you typed. 
-7. Check, _**Managed (.NET Core for Unix)**_
-8. Click, **OK**
+8. Check, _**Managed (.NET Core for Unix)**_
+9. Click, **OK**
 
-Next Visual Studio will briefly show a pop-up stating, "_Launching debugger adapter..._" and hit your breakpoint
+Next Visual Studio will briefly show a pop-up stating, "_Launching debugger adapter..._". This may take a moment.
+
+_**Enjoy debugging!**_
 
 ### Firewall
 
