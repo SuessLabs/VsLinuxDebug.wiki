@@ -4,12 +4,28 @@ In most cases, you should be able to automatically debug via **Build, Deploy and
 
 To debug Linux GUI applications debugging, a solution is currently in progress. For now, you'll have to use this semi-automated process.
 
-## Steps
+## Console Apps Only
 
-For Console apps only, perform the following:
+In the app's `Main()` add, `Console.ReadLine()` at the beginning.
 
-* In the app's `Main()` add the line, `Console.ReadLine()` at the beginning.
-* This can be surrounded by `#if DEBUG` to ensure this doesn't go into your software Releases
+This will allow your app to start up and wait for you to **Attach to Process** as seen in the next section below.
+
+> **PRO TIP:** For professional/enterprise applications, you may want to surround this with a compiler switch like, `#if DEBUG`, to ensure this doesn't go into your software Releases
+>
+> ```cs
+> public static void Main(string[] args)
+> {
+>   #if DEBUG
+>   Console.ReadLine();
+>   #endif
+>
+>   // Set breakpoint here for testing
+>   Console.WriteLine("Welcome to, VS Linux Debugger!");
+>   // .. Remaining app code below
+> }
+> ```
+
+## GUI and Console Steps
 
 1. (VS) Linux Debugger > **Build and Deploy**
 2. Run the app on the remote machine via, `dotnet MyApp.dll`
@@ -25,9 +41,10 @@ For Console apps only, perform the following:
 
 Next Visual Studio will briefly show a pop-up stating, "_Launching debugger adapter..._" and hit your breakpoint
 
+### Firewall
 
-### Extended Debugging
+Ensure that you have the appropriate Firewall access to your remote machine via SSH.
 
-
-    * Click, **Find**
-    * If prompted, accept the Window Defender Firewall prompt, clicking appropriate boxes (_both Private and Public if applicable_)
+To assist, in the _Attach to Process_ dialog:
+* After inputting your Connection Target details, click, **Find** 
+* If prompted, accept the Window Defender Firewall prompt, clicking appropriate boxes (_both Private and Public if applicable_)
