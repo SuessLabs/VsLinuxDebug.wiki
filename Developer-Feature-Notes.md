@@ -22,6 +22,8 @@ This command is used to execute the app on the remote machine and display it on 
 
 **Steps:**
 
+The following steps are used to launch the app from a Virtual Machine running from the same machine.
+
 1. Start, VCXSrv (_XLaunch_)
 2. Local Terminal: `$env:DISPLAY="localhost:0"`
 3. Local Terminal: `ssh USERNAME@ipaddress-Y`   (_-X also works)
