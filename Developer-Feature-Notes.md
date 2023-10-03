@@ -27,6 +27,10 @@ The following steps are used to launch the app from a Virtual Machine running fr
 1. Start, VCXSrv (_XLaunch_)
 2. Local Terminal: `$env:DISPLAY="localhost:0"`
 3. Local Terminal: `ssh USERNAME@ipaddress-Y`   (_-X also works)
+4. Launch the app: `dotnet VSLinuxDbg/SampleApp/SampleApp.dll`
 
 **Possible Errors:**
 * `connect localhost port 6000: Connection refused` - _Caused by VPN and IT permissions_
+
+**Test Later:**
+* `DISPLAY=IPADDRESS:0 dotnet VSLinuxDbg/TestApp/TestApp.dll`
