@@ -11,7 +11,14 @@ dotnet publish -c Release -o publish -r linux-x64 -p:PublishReadyToRun=true -p:P
 This command is used to execute the app on the remote machine and display it on your local machine
 
 **Requires**
-* `vcxsrv` - Local Machine
+* Install `vcxsrv` on your local Windows machine
+* On Remote Linux device:
+  1. `sudo apt-get install libgbm1 libgl1-mesa-dri libegl1-mesa libinput10`
+  2. `sudo nano /etc/ssh/sshd_config`
+  3. Enable:
+     * `X11Forwarding yes`
+     * `X11UseLocalhost yes`
+  4. `sudo systemctl restart sshd`
 
 **Steps:**
 
